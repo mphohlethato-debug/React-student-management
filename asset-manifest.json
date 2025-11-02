@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-student-management/static/css/main.8f81ac4d.css",
+    "main.js": "/React-student-management/static/js/main.c7acf0d1.js",
+    "index.html": "/React-student-management/index.html",
+    "main.8f81ac4d.css.map": "/React-student-management/static/css/main.8f81ac4d.css.map",
+    "main.c7acf0d1.js.map": "/React-student-management/static/js/main.c7acf0d1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8f81ac4d.css",
+    "static/js/main.c7acf0d1.js"
+  ]
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.8f81ac4d.css","mappings":"AAAA,KAAgE,kBAAmB,CAAlE,yCAA6C,CAAvD,QAA8E,CAAE,KAAO,YAAe","sources":["styles.css"],"sourcesContent":["body { margin:0; font-family: Inter, Roboto, Arial, sans-serif; background: #f4f6fb; } .app { padding: 24px; }"],"names":[],"sourceRoot":""}
